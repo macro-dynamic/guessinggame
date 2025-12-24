@@ -9,7 +9,3 @@ Run the script using:
 bash guessinggame.sh
 ```
 
-## Build Information
-**Generated:** Wednesday, December 24, 2025 6:01:45 PM
-
-**Lines of Code:** 44 lines
